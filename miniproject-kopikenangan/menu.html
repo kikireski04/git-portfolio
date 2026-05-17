@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Kopi Kenangan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#f8f5f2]">
+
+  <!-- Navbar -->
+  <nav class="bg-red-700 text-white p-4 flex justify-center gap-6 shadow-lg">
+    <a href="index.html" class="hover:text-yellow-200 transition">Home</a>
+    <a href="menu.html" class="hover:text-yellow-200 transition">Menu</a>
+    <a href="about.html" class="hover:text-yellow-200 transition">About</a>
+  </nav>
+
+  <!-- Title -->
+  <div class="p-10 text-center">
+    <h1 class="text-5xl font-bold text-red-700">Our Menu ☕</h1>
+    <p class="text-gray-500 mt-4">
+      Customer favorite drinks and freshly baked snacks
+    </p>
+  </div>
+
+  <!-- Menu Cards -->
+  <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 px-6 pb-20">
+
+    <!-- Coffee -->
+    <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+      <img src="assets/icedcoffe.png" class="h-72 w-full object-cover">
+
+      <div class="p-6">
+        <h2 class="text-2xl font-bold">Coffee</h2>
+
+        <p class="text-gray-500 mt-3">
+          Fresh espresso blended with creamy milk for your perfect coffee moment.
+        </p>
+
+        <div class="flex justify-end mt-6">
+          <button class="bg-red-700 text-white px-6 py-3 rounded-2xl hover:bg-red-800 transition">
+            Order Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Non Coffee -->
+    <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+      <img src="assets/matcha.png" class="h-72 w-full object-cover">
+
+      <div class="p-6">
+        <h2 class="text-2xl font-bold">Non Coffee</h2>
+
+        <p class="text-gray-500 mt-3">
+          Refreshing and flavorful drinks crafted for every mood and moment.
+        </p>
+
+        <div class="flex justify-end mt-6">
+          <button class="bg-red-700 text-white px-6 py-3 rounded-2xl hover:bg-red-800 transition">
+            Order Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Snack -->
+    <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+      <img src="assets/snack.png" class="h-72 w-full object-cover">
+
+      <div class="p-6">
+        <h2 class="text-2xl font-bold">Fresh Snack</h2>
+
+        <p class="text-gray-500 mt-3">
+          Freshly baked snacks and pastries to complete your relaxing break.
+        </p>
+
+        <div class="flex justify-end mt-6">
+          <button class="bg-red-700 text-white px-6 py-3 rounded-2xl hover:bg-red-800 transition">
+            Order Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

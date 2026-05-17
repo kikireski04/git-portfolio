@@ -1,0 +1,33 @@
+body{
+  font-family: Arial;
+  margin:0;
+  background:#f5f5f5;
+}
+
+header{
+  background:#b91c1c;
+  color:white;
+  text-align:center;
+  padding:40px;
+}
+
+section{
+  padding:40px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  margin-top:20px;
+  border-radius:10px;
+}
+
+a{
+  display:inline-block;
+  margin-top:10px;
+  text-decoration:none;
+  background:#b91c1c;
+  color:white;
+  padding:10px 15px;
+  border-radius:5px;
+}
